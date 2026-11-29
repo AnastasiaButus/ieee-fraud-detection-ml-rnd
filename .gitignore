@@ -21,3 +21,6 @@ __pycache__/
 .venv/
 .conda/
 .DS_Store
+
+# Агрегированные результаты ДЗ3
+!results/hw3/*.csv
