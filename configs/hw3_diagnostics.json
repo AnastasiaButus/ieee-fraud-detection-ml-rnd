@@ -1,0 +1,15 @@
+{
+  "experiment_id": "HW3_ieee_fraud_B_identity_error_robustness_v1",
+  "hw2_config": "configs/hw2_experiments.json",
+  "hw2_reference": "results/hw2/experiments_by_fold.csv",
+  "selected_variant": "B_identity",
+  "selected_hw2_run_ids": ["hw2_f1_B_identity", "hw2_f2_B_identity", "hw2_f3_B_identity"],
+  "primary_metric": "roc_auc",
+  "additional_metrics": ["average_precision", "precision_at_1pct", "recall_at_1pct"],
+  "fold_quantiles": [0.4, 0.6, 0.8],
+  "top_fraction": 0.01,
+  "seed": 42,
+  "training_fractions": [1.0, 0.5, 0.2],
+  "identity_mask_fractions": [0.0, 0.1, 0.3],
+  "results_dir": "results/hw3"
+}
